@@ -10,10 +10,13 @@ permalink: /en/privacy-policy/
 
 # Privacy Policy
 
-## About Ad Serving
+## About Ad Delivery
 
-This site uses a third-party ad serving service (Google AdSense). These ad serving providers may use cookies to display ads tailored to users' interests.
-We do not identify individual users or use their information without permission.
+Although we do not currently use this service on our site,
+we may use a third-party ad serving service (Google AdSense) in the future.
+Such ad serving providers may use cookies to display ads tailored to users' interests. <br>
+In this regard, users can disable personalized ads in Google’s ad settings (Ad Settings: [google adsettings](https://adssettings.google.com/)).
+Alternatively, you can disable the use of third-party cookies at [aboutads.info](https://youradchoices.com/).
 
 ## About Web Analytics Tools
 
