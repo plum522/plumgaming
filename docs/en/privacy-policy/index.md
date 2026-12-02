@@ -24,7 +24,8 @@ This site uses Cloudflare Web Analytics. This tool does not use cookies and does
 
 ## About the Contact Form
 
-Information submitted via the contact form (name, email address, and inquiry details) is used solely for the purpose of responding to your inquiry and will not be provided to or disclosed to third parties.
+We use an external service (Formspree), and the information you submit is processed and stored by that service. <br>
+The information submitted via the contact form (your name, email address, and inquiry details) will be used solely for the purpose of responding to your inquiry. Except as required by law, we will not provide or disclose this information to any third parties other than Formspree without your consent.
 
 ## Disclaimer
 
