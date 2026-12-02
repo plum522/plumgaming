@@ -15,7 +15,7 @@ permalink: /privacy-policy/
 今後第三者配信の広告サービス（Google AdSense）を利用する場合があります。
 このような広告配信事業者は、ユーザーの興味に応じた広告を表示するためにCookieを使用することがあります。
 この点においてユーザーは、Googleの広告設定でパーソナライズ広告を無効にすることもできます(広告設定：[google adsettings](https://adssettings.google.com/)）。
-または、aboutads.info で、第三者配信事業者のCookieの使用を無効にできます。
+または、[aboutads.info](https://youradchoices.com/) で、第三者配信事業者のCookieの使用を無効にできます。
 
 ## アクセス解析ツールについて
 
