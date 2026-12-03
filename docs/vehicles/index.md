@@ -17,8 +17,8 @@ grid_icon: "🚚"
 
 内容
 
-- [トラック図鑑](vehicles/truck/)：トラックの種類と、価格・性能の一覧
-- [トレーラー図鑑](vehicles/trailer/)：トレーラーの種類と、運べる荷物・必要レベル
+- [トラック図鑑](/vehicles/truck/)：トラックの種類と、価格・性能の一覧
+- [トレーラー図鑑](/vehicles/trailer/)：トレーラーの種類と、運べる荷物・必要レベル
 - [トラックのカスタマイズ](/vehicles/truck-customization/)：トラックの改造内容
 - [トレーラーのカスタマイズ](/vehicles/trailer-customization/)：トレーラーの改造内容
 
