@@ -20,4 +20,4 @@ grid_icon: "🔰"
 [初めてのジョブ](/getting-started/first-job/)：最初のジョブを受けるまでの手順
 [ゲーム内要素](/getting-started/game-elements/)：画面や用語の説明
 
-基本を覚えたら、[攻略](/docs/guides/)カテゴリで、効率的な稼ぎ方を確認してください。
+基本を覚えたら、[攻略](/docs/guides/)カテゴリで、効率的な稼ぎ方を確認してみましょう。
