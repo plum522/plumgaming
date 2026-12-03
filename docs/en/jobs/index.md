@@ -47,3 +47,6 @@ A job’s required level affects not only its difficulty but also its rewards; f
 To determine the rules governing job rewards, the characteristics of each job, and how many types of jobs exist in this game,
 we conducted our own analysis of approximately 3,000 jobs on this site.
 If you’d like to learn more about the detailed specifications of jobs in this game, please check out the pages below.
+
+[How Job Rewards Are Determined](/en/jobs/reward-mechanics/)
+[List of Observed Jobs](/en/jobs/job-list/)
