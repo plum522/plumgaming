@@ -14,7 +14,7 @@ In this category, we’ll walk you through everything you need to know before st
 
 We’ve focused on the areas where beginners often struggle, such as controls and how to accept jobs.<br>
 
-Recommended Reading Order<br>
+## Recommended Reading Order<br>
 
 [Getting Started](/en/getting-started/how-to-start/): Initial setup and the process for starting the game<br>
 [How to Choose a Control Scheme](/en/getting-started/control-scheme/): Types of control schemes and their features<br>
