@@ -15,10 +15,8 @@ On this page, we’ll take a deeper look at the jobs in this game based on the d
 
 Scope of the Survey: 9 cities with garages, 2,889 entries, no owned trailers, Version 0.70.64, Survey Date: October 28, 2026
 
-{% comment %}
 This list includes all job types observed during actual gameplay. Since this is not based on an analysis of game files, we cannot definitively rule out the existence of jobs that occur under special conditions or with low probability (such as intended features or bugs), and there may be jobs not included in this list.
 The reward multiplier is calculated relative to the base reward for jobs with the same origin > destination (median value for jobs with a weight of 40 t or less and a required level other than Level 30).
-{% endcomment %}
 
 * Indicates a provisional value based on fewer than 5 observations.
 
