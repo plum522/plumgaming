@@ -18,10 +18,12 @@
 無料でTOE3用のスキンを大量に公開している専門のサイトが複数あります。<br>
 そのため、特別なスキンが欲しい場合を除き、自分で作らなくてもたくさんのスキンを楽しめます。
 
-[]()
-[]()
-[]()
+[Truckers of Europe 3 Skins](https://toe3.apendiskins.com/)
+[Apendi Skins](https://apendiskins.com/)
+[SKINS TRUCKERS OF EUROPE 3 - KIVEL SKINZ](https://www.garageskins.com.br/)
 
+欲しいスキンがない場合は自作することもできます。<br>
+自作のためのアプリやソフトは複数存在しますが、それぞれでやり方の違いもあるためここでは深く紹介しません。
 
 2. スキンを手に入れたら、トラックもしくはトレーラーのカスタマイズ画面から、「肌と色」項目を選ぶ必要があります。
 3. 「新しいスキンを追加」を押しましょう
